@@ -1,0 +1,2 @@
+# 854c2521-5908-4f51-8058-cd12cf301125-hero-1
+Hero section variant 1 for 854c2521-5908-4f51-8058-cd12cf301125
